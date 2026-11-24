@@ -21,6 +21,8 @@ DEPENDENCIES="
         dev-libs/libsass[>=3.6.6]
 "
 
+RESTRICT="test" # No test
+
 src_prepare() {
     export SYSTEM_SASS=1
     setup-py_src_prepare
