@@ -1,7 +1,7 @@
 # Copyright 2025 Pierre Lejeune <superheron@gmail.com>
 # Distributed under the terms of the GNU General Public License v2
 
-require github [ user=sbraz tag="v${PV}" ] py-pep517 [ backend=pdm-backend test=pytest ]
+require github [ user=sbraz tag="v${PV}" ] py-pep517 [ backend=pdm-backend blacklist="3.9" test=pytest ]
 
 SUMMARY="A Python wrapper around the MediaInfo library"
 DESCRIPTION="
